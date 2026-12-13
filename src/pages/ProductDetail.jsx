@@ -1,0 +1,60 @@
+import { Link, useParams } from "react-router-dom";
+import Seo from "../components/Seo.jsx";
+import { PRODUCTS } from "../data.js";
+
+export default function ProductDetail() {
+  const { slug } = useParams();
+  const p = PRODUCTS.find((x) => x.slug === slug);
+  if (!p) {
+    return (
+      <section className="section">
+        <div className="container narrow">
+          <Seo title="Product not found | SPREXX Manufacturing" description="Product not found." />
+          <h1>Product not found</h1>
+          <Link to="/products" className="btn">Back to products</Link>
+        </div>
+      </section>
+    );
+  }
+  return (
+    <>
+      <Seo
+        title={`${p.name} Manufacturer in Chennai | SPREXX Manufacturing`}
+        description={`${p.short} Made in Avadi, Chennai. Request a quote from SPREXX Manufacturing.`}
+      />
+      <section className="section product-detail-section">
+        <div className="container">
+          <p className="crumbs"><Link to="/products">Products</Link> / {p.name}</p>
+          <div className="detail-grid">
+            <div className="detail-media">
+              <img className="product-detail-img" src={p.image} alt={p.name} />
+            </div>
+            <div className="detail-info">
+              <h1>{p.name}</h1>
+              <p className="lead detail-lead">{p.body}</p>
+              <div className="detail-meta">
+                <div>
+                  <h2>Typical uses</h2>
+                  <ul className="ticks">
+                    {p.uses.map((u) => <li key={u}>{u}</li>)}
+                  </ul>
+                </div>
+                <div>
+                  <h2>Specifications</h2>
+                  <table className="spec">
+                    <tbody>
+                      {p.specs.map(([k, v]) => (
+                        <tr key={k}><th>{k}</th><td>{v}</td></tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <Link to="/contact" className="btn">Request a quote</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
