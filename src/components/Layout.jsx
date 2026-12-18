@@ -111,6 +111,7 @@ export default function Layout() {
             <p>{COMPANY.address}</p>
             <p>{COMPANY.phone}</p>
             <p>{COMPANY.email}</p>
+            <p>{COMPANY.gst}</p>
           </div>
           <div>
             <h4>Products</h4>

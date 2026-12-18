@@ -6,8 +6,8 @@ export const COMPANY = {
   phone: "+91 8122940403",
   whatsapp: "918122940403",
   email: "sales@sprexx.com",
-  address: "No: 5, 9th Street, Kamaraj Nagar, Avadi - 600071",
-  gst: "GSTIN: to be added",
+  address: "No: 248, 2nd Floor, New Tiny Sector, Industrial Estate, Ambattur, Chennai - 600058",
+  gst: "GSTIN: 33CXKPP1535J1ZB",
 };
 
 export const BUSHING_PRODUCTS = [
