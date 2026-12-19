@@ -8,9 +8,9 @@ const OPERATIONS = [
 ];
 
 const OP_IMAGES = [
-  { src: "/images/operations/op-grinding.jpg", alt: "Cylindrical grinding operation" },
-  { src: "/images/operations/op-honing.jpg", alt: "Precision honing operation" },
-  { src: "/images/operations/op-turning.jpg", alt: "CNC turning operation" },
+  { src: "/images/operations/operation1.jpeg", alt: "Cylindrical grinding operation" },
+  { src: "/images/operations/operation2.jpeg", alt: "Precision honing operation" },
+  { src: "/images/operations/operation3.jpeg", alt: "CNC turning operation" },
 ];
 
 export function OperationsSection({ asPage = false }) {
