@@ -76,8 +76,8 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact SPREXX Manufacturing | Chennai"
-        description="Send your drawing or enquiry for drill bushes and jig bushes to SPREXX Manufacturing, Chennai."
+        title="Contact SPREXX Manufacturing | Ambattur, Chennai"
+        description="Send your drawing or enquiry for drill bushes and jig bushes to SPREXX Manufacturing, Ambattur, Chennai."
       />
       <ContactSection asPage />
     </>

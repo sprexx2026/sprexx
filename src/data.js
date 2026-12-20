@@ -1,7 +1,7 @@
 export const COMPANY = {
   name: "SPREXX Manufacturing",
   tagline: "Precision. Every part. Every time.",
-  city: "Avadi, Chennai, Tamil Nadu",
+  city: "Ambattur, Chennai, Tamil Nadu",
   // TODO: replace these placeholders with real details before launch
   phone: "+91 8122940403",
   whatsapp: "918122940403",

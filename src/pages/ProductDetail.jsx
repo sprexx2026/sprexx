@@ -20,7 +20,7 @@ export default function ProductDetail() {
     <>
       <Seo
         title={`${p.name} Manufacturer in Chennai | SPREXX Manufacturing`}
-        description={`${p.short} Made in Avadi, Chennai. Request a quote from SPREXX Manufacturing.`}
+        description={`${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.`}
       />
       <section className="section product-detail-section">
         <div className="container">
