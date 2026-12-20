@@ -77,7 +77,7 @@ export default function Contact() {
     <>
       <Seo
         title="Contact SPREXX Manufacturing | Ambattur, Chennai"
-        description="Send your drawing or enquiry for drill bushes and jig bushes to SPREXX Manufacturing, Ambattur, Chennai."
+        description="Send your drawing or enquiry for drill bushes and jig bushes to SPREXX Manufacturing, Ambattur, Chennai. We supply customers across India and worldwide."
       />
       <ContactSection asPage />
     </>

@@ -19,7 +19,7 @@ export function AboutSection({ asPage = false }) {
             <h2>About SPRE<span className="x-blue">X</span><span className="x-pink">X</span></h2>
           )}
           <p className="lead">
-            SPREXX Manufacturing is a precision engineering company based in Chennai, Tamil Nadu.
+            SPREXX Manufacturing is a precision engineering company based in Ambattur, Chennai, Tamil Nadu.
             We manufacture drill bushes and jig bushes, including plain, headed, slip fixed,
             bullet nose, standard, and customized bushes made to customer drawings.
           </p>
@@ -45,8 +45,8 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About SPREXX Manufacturing | Precision Engineering in Chennai"
-        description="SPREXX Manufacturing is a precision engineering company in Chennai making drill bushes and jig bushes for tooling and automotive customers."
+        title="About SPREXX Manufacturing | Precision Engineering in Ambattur, Chennai"
+        description="SPREXX Manufacturing is a precision engineering company in Chennai making drill bushes and jig bushes for tooling and automotive customers in India and worldwide."
       />
       <AboutSection asPage />
     </>

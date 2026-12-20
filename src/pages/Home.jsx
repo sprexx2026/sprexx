@@ -86,7 +86,7 @@ export default function Home() {
     <>
       <Seo
         title="SPREXX Manufacturing Chennai | Drill Bush & Jig Bush Manufacturer in Ambattur"
-        description="Bringing over 15 years of precision engineering expertise to the manufacture of high-quality drill bushes, jig bushes and custom tooling components from Ambattur, Chennai, India."
+        description="Bringing over 15 years of precision engineering expertise to the manufacture of high-quality drill bushes, jig bushes and custom tooling components from Ambattur, Chennai, India, supplying customers across India and worldwide."
       />
       <div className="hero-viewport">
         <section id="home" className="hero">
