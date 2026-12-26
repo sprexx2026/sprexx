@@ -7,7 +7,7 @@ export const COMPANY = {
   phone: "+91 8148279159",
   whatsapp: "918122940403",
   email: "sales@sprexx.com",
-  address: "No: 248, 2nd Floor, New Tiny Sector, Industrial Estate, Ambattur, Chennai - 600058",
+  address: "No: 248, 2nd Floor, New Tiny Sector, Industrial Estate, Ambattur, Chennai, Tamil Nadu - 600058, India",
   gst: "GSTIN: 33CXKPP1535J1ZB",
 };
 
