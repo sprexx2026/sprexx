@@ -38,6 +38,7 @@ export function ContactSection({ asPage = false }) {
             <div className="contact-item">
               <span className="contact-label">Phone / WhatsApp</span>
               <p><a href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`}>{COMPANY.phone}</a></p>
+              <p><a href={`tel:${COMPANY.phone2.replace(/\s+/g, "")}`}>{COMPANY.phone2}</a></p>
             </div>
             <div className="contact-item">
               <span className="contact-label">Email</span>

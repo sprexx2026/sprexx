@@ -4,6 +4,7 @@ export const COMPANY = {
   city: "Ambattur, Chennai, Tamil Nadu",
   // TODO: replace these placeholders with real details before launch
   phone: "+91 8122940403",
+  phone2: "+91 8148279159",
   whatsapp: "918122940403",
   email: "sales@sprexx.com",
   address: "No: 248, 2nd Floor, New Tiny Sector, Industrial Estate, Ambattur, Chennai - 600058",

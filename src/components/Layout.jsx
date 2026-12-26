@@ -110,6 +110,7 @@ export default function Layout() {
             <h4>Contact</h4>
             <p>{COMPANY.address}</p>
             <p>{COMPANY.phone}</p>
+            <p>{COMPANY.phone2}</p>
             <p>{COMPANY.email}</p>
             <p>{COMPANY.gst}</p>
           </div>
