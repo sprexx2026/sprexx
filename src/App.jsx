@@ -8,6 +8,8 @@ import Capabilities from "./pages/Capabilities.jsx";
 import Operations from "./pages/Operations.jsx";
 import Quality from "./pages/Quality.jsx";
 import Contact from "./pages/Contact.jsx";
+import Landing from "./pages/Landing.jsx";
+import { LANDING_PAGES } from "./landingPages.js";
 
 export default function App() {
   return (
@@ -21,6 +23,9 @@ export default function App() {
         <Route path="capabilities" element={<Capabilities />} />
         <Route path="quality" element={<Quality />} />
         <Route path="contact" element={<Contact />} />
+        {LANDING_PAGES.map((p) => (
+          <Route key={p.slug} path={p.slug} element={<Landing page={p} />} />
+        ))}
         <Route path="*" element={<Home />} />
       </Route>
     </Routes>

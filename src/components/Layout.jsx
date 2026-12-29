@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { COMPANY } from "../data.js";
+import { LANDING_PAGES } from "../landingPages.js";
 
 function Logo() {
   return (
@@ -120,6 +121,12 @@ export default function Layout() {
             <p><Link to="/products/headed-bushes">Headed bushes</Link></p>
             <p><Link to="/products/slip-fixed-bushes">Slip fixed bushes</Link></p>
             <p><Link to="/products/customized-bushes">Customized bushes</Link></p>
+          </div>
+          <div>
+            <h4>Popular</h4>
+            {LANDING_PAGES.slice(0, 4).map((p) => (
+              <p key={p.slug}><Link to={`/${p.slug}`}>{p.nav}</Link></p>
+            ))}
           </div>
         </div>
         <div className="container copyright">
