@@ -12,7 +12,7 @@ export default function Seo({ title, description, canonical }) {
     meta.content = description;
     window.scrollTo(0, 0);
     const canonicalUrl = canonical || window.location.origin + window.location.pathname;
-    let link = document.querySelector( 'link[rel=''canonical'']');
+    let link = document.querySelector("link[rel=canonical]");
     if (!link) {
       link = document.createElement("link");
       link.rel = "canonical";
