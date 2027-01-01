@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-export default function Seo({ title, description }) {
+export default function Seo({ title, description, canonical }) {
   useEffect(() => {
     document.title = title;
     let meta = document.querySelector('meta[name="description"]');
@@ -11,6 +11,14 @@ export default function Seo({ title, description }) {
     }
     meta.content = description;
     window.scrollTo(0, 0);
-  }, [title, description]);
+    const canonicalUrl = canonical || window.location.origin + window.location.pathname;
+    let link = document.querySelector("link[rel=canonical]");
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "canonical";
+      document.head.appendChild(link);
+    }
+    link.href = canonicalUrl;
+  }, [title, description, canonical]);
   return null;
 }
