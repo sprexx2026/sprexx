@@ -26,6 +26,8 @@ export default function ProductDetail() {
         : slug === "slip-fixed-bushes" ? "DIN 173 Slip Fixed Drill Bushes Manufacturer in Chennai | SPREXX"
         : slug === "customized-bushes" 
         ? "Custom Drill Bushes & Jig Bushes Manufacturer in Chennai | SPREXX"
+        : slug === "bullet-nose-bushes"
+        ? "Bullet Nose Bushes Manufacturer in Chennai, India | SPREXX"
         : `${p.name} Manufacturer in Chennai | SPREXX Manufacturing `
         }
         description=
@@ -36,7 +38,9 @@ export default function ProductDetail() {
         ? "SPREXX Manufacturing produces DIN 173 slip fixed drill bushes in Chennai, India, for drilling jigs and fixtures. Suitable for quick bush changeovers and customized tooling applications."
         : slug === "customized-bushes"
         ? "SPREXX Manufacturing produces customized precision drill bushes and jig bushes in Chennai, India. Special profiles, stepped diameters, grooves and non-standard bushes manufactured according to customer drawings."
-          : '${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.'
+        : slug === "bullet-nose-bushes"
+        ? "SPREXX Manufacturing produces precision bullet nose bushes in Chennai, India, for fixture alignment, locating pins and automated tooling. Custom dimensions and chamfered or radius entry profile available."
+        : '${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.'
         }
       />
       <section className="section product-detail-section">
