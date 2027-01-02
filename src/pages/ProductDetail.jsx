@@ -23,12 +23,15 @@ export default function ProductDetail() {
           slug === "headed-bushes" ? "DIN 172 Headed Drill Bushes Manufacturer in Chennai | SPREXX" 
         : slug === "plain-bushes"
         ? "DIN 179 Plain Drill Bushes Manufacturer in Chennai | SPREXX" 
-        :`${p.name} Manufacturer in Chennai | SPREXX Manufacturing `
+        : slug === "slip-fixed-bushes" ? "DIN 173 Slip Fixed Drill Bushes Manufacturer in Chennai | SPREXX"
+        : `${p.name} Manufacturer in Chennai | SPREXX Manufacturing `
         }
         description=
         {slug === "headed-bushes" ? "SPREXX Manufacturing produces precision DIN 172 headed drill bushes in Chennai, India, for drilling jigs and fixtures. Custom specification available."
         : slug === "plain-bushes"
         ? "SPREXX Manufacturing produces precision DIN 179 plain drill bushes in Chennai, India, for accurate drill guidance in jigs and fixtures. Standard and customized sizes available."
+        : slug === "slip-fixed-bushes" 
+        ? "SPREXX Manufacturing produces DIN 173 slip fixed drill bushes in Chennai, India, for drilling jigs and fixtures. Suitable for quick bush changeovers and customized tooling applications."
         : '${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing. '
         }
       />
