@@ -19,8 +19,8 @@ export default function ProductDetail() {
   return (
     <>
       <Seo
-        title={`${p.name} Manufacturer in Chennai | SPREXX Manufacturing`}
-        description={`${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.`}
+        title={slug === "headed-bushes" ? "DIN 172 Headed Drill Bushes Manufacturer in Chennai | SPREXX" :`${p.name} Manufacturer in Chennai | SPREXX Manufacturing`}
+        description={slug === "headed-bushes" ? "SPREXX Manufacturing produces precision DIN 172 headed drill bushes in Chennai, India, for drilling jigs and fixtures. Custom specifications available." `${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.`}
       />
       <section className="section product-detail-section">
         <div className="container">
