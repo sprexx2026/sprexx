@@ -30,6 +30,8 @@ export default function ProductDetail() {
         ? "Bullet Nose Bushes Manufacturer in Chennai, India | SPREXX"
         : slug === "standard-bushes"
         ? "Standard Drill Bushes & Jig Bushes Manufacturer in Chennai | SPREXX"
+        : slug === "slotted-bush"
+        ? "Precision Slotted Bush Manufacturer in Chennai | SPREXX"
         : `${p.name} Manufacturer in Chennai | SPREXX Manufacturing `
         }
         description=
@@ -44,6 +46,8 @@ export default function ProductDetail() {
         ? "SPREXX Manufacturing produces precision bullet nose bushes in Chennai, India, for fixture alignment, locating pins and automated tooling. Custom dimensions and chamfered or radius entry profile available."
         : slug === "standard-bushes"
           ? "SPREXX Manufacturing produces standard drill bushes and jig bushes in Chennai, India. Metric and imperial sizes for drilling fixtures, tool rooms and precision engineering applications. Custom sizes available."
+        : slug === "slotted-bush"
+        ? "SPREXX Manufacturing produces precision slotted and locking bushes in Chennai, India, for drilling jigs and anti-rotation slots available for industrial tooling applications."
         : '${p.short} Made in Ambattur, Chennai. Request a quote from SPREXX Manufacturing.'
         }
       />
