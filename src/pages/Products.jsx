@@ -60,8 +60,8 @@ export default function Products() {
   return (
     <>
       <Seo
-        title="Bushes & Jig Components | Products | SPREXX Manufacturing"
-        description="Bushes, plain bushes, headed bushes, slip fixed bushes, customized bushes, bullet nose bushes, standard bushes, dowel pins, locating pins, and grinding & honing job works from SPREXX Manufacturing, Chennai."
+        title="Precision Bush Manufacturers in Chennai | Drill & Jig Bushes | SPREXX"
+        description="SPREXX Manufacturing produces precision drill bushes, jig bushes, headed bushes, plain bushes, slip bushes, customized bushes, bullet nose bushes, dowel pins and locating pins, in Chennai, India. Explore our products and request a quotation."
       />
       <ProductsSection asPage />
     </>
